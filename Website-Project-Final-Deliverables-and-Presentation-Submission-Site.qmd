@@ -1,0 +1,49 @@
+---
+title: "Website Project Final Deliverables and Presentation Submission Site"
+author: "Alexa Bueno"
+format: html
+---
+
+## Term Project: Portfolio Website Construction
+
+This is my submission for the IBM 6500 term project. My portfolio website is built with Quarto and focuses on e-commerce and digital marketing analytics roles.
+
+## Main Submission Links
+
+- Website URL: [https://alexa-bueno-ibm6500.netlify.app/](https://alexa-bueno-ibm6500.netlify.app/)
+- GitHub repo URL: [https://github.com/Buenoalexa11/IBM6500-M10](https://github.com/Buenoalexa11/IBM6500-M10)
+- This submission file on GitHub: [Website-Project-Final-Deliverables-and-Presentation-Submission-Site.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/Website-Project-Final-Deliverables-and-Presentation-Submission-Site.qmd)
+
+## Required Site Tabs (Live Pages)
+
+| Tab | Live page | Source file on GitHub |
+|---|---|---|
+| Home | [Home](https://alexa-bueno-ibm6500.netlify.app/) | [index.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/index.qmd) |
+| Digital Marketing | [Digital Marketing](https://alexa-bueno-ibm6500.netlify.app/digital-marketing.html) | [digital-marketing.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/digital-marketing.qmd) |
+| Marketing Analytics | [Marketing Analytics](https://alexa-bueno-ibm6500.netlify.app/marketing-analytics.html) | [marketing-analytics.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/marketing-analytics.qmd) |
+| Resume | [Resume](https://alexa-bueno-ibm6500.netlify.app/resume.html) | [resume.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/resume.qmd) |
+| Revealjs Presentation | [Portfolio Presentation](https://alexa-bueno-ibm6500.netlify.app/portfolio-slides.html) | [portfolio-slides.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/portfolio-slides.qmd) |
+| Website Traffic Analytics | [Website Traffic Analytics](https://alexa-bueno-ibm6500.netlify.app/wellness-ranch-ga4.html) | [wellness-ranch-ga4.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/wellness-ranch-ga4.qmd) |
+
+## Additional Pages (More Menu)
+
+| Page | Live page | Source file on GitHub |
+|---|---|---|
+| CEP Dashboard | [CEP Dashboard](https://alexa-bueno-ibm6500.netlify.app/dashboard.html) | [dashboard.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/dashboard.qmd) |
+| Project Listings | [Project Listings](https://alexa-bueno-ibm6500.netlify.app/listings.html) | [listings.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/listings.qmd) |
+| Site Styling | [Site Styling](https://alexa-bueno-ibm6500.netlify.app/styling.html) | [styling.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/styling.qmd) |
+
+## Project Pages
+
+| Project | Live page | Source file on GitHub |
+|---|---|---|
+| Walmart Forecasting (IBM 6520) | [Walmart Forecasting](https://alexa-bueno-ibm6500.netlify.app/projects/walmart-forecasting.html) | [walmart-forecasting.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/projects/walmart-forecasting.qmd) |
+| TRI Wildfire Analytics | [TRI Wildfire Analytics](https://alexa-bueno-ibm6500.netlify.app/projects/tri-wildfire-analytics.html) | [tri-wildfire-analytics.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/projects/tri-wildfire-analytics.qmd) |
+| EFCU Dashboard | [EFCU Dashboard](https://alexa-bueno-ibm6500.netlify.app/projects/efcu-dashboard.html) | [efcu-dashboard.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/projects/efcu-dashboard.qmd) |
+| Wellness Ranch SEO | [Wellness Ranch SEO](https://alexa-bueno-ibm6500.netlify.app/projects/wellness-ranch-seo.html) | [wellness-ranch-seo.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/projects/wellness-ranch-seo.qmd) |
+
+## Appendix
+
+- Repo: https://github.com/Buenoalexa11/IBM6500-M10
+- Live website: https://alexa-bueno-ibm6500.netlify.app/
+- This file on GitHub: https://github.com/Buenoalexa11/IBM6500-M10/blob/main/Website-Project-Final-Deliverables-and-Presentation-Submission-Site.qmd
