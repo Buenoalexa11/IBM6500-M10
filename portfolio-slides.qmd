@@ -1,0 +1,141 @@
+---
+title: "Alexa Bueno"
+subtitle: "E-Commerce & Digital Marketing Analytics | Portfolio Presentation"
+author: "Alexa Bueno"
+date: "December 2026"
+description: "A short presentation of Alexa Bueno's portfolio: target roles, skills, analytics projects, and how the site was built."
+format:
+  revealjs:
+    theme: [default, portfolio-slides.scss]
+    slide-number: true
+    transition: fade
+    footer: "alexa-bueno-ibm6500.netlify.app"
+---
+
+## About Me
+
+- Marketing and operations professional in **Los Angeles**
+- **M.S. Digital Marketing & Analytics**, Cal Poly Pomona (expected May 2027)
+- **B.S. Marketing**, Cal State LA (2025)
+- Currently **B2C Operations & Marketing Specialist** at Hamee and ByUR, working across TikTok Shop, Shopify, Walmart, Amazon, and Target Plus
+
+::: takeaway
+**Who this site is for:** hiring managers and recruiters looking for a digital marketing or e-commerce marketing analyst.
+:::
+
+::: {.notes}
+Introduce yourself, then name the audience in one sentence. This is the first talking point for the website in general: intended audience.
+:::
+
+## The Roles I Am Aiming For
+
+::: {.columns}
+::: {.column width="33%"}
+::: card-box
+**E-Commerce Marketing Analyst**
+
+Marketplace reporting across channels
+:::
+:::
+::: {.column width="33%"}
+::: card-box
+**Digital Marketing Analyst**
+
+Web analytics, SEO, and GA4
+:::
+:::
+::: {.column width="33%"}
+::: card-box
+**Email & CRM Marketing Analyst**
+
+Klaviyo and HubSpot customer behavior
+:::
+:::
+:::
+
+## What I Bring
+
+| Analytics & Tools | Marketing & E-Commerce |
+|---|---|
+| GA4, Looker Studio, Tableau | Email marketing (Klaviyo, HubSpot) |
+| R, Quarto, GitHub | TikTok Shop, Shopify, Walmart, Amazon, Target Plus |
+| SQL and BigQuery | Creator and influencer partnerships |
+| Excel PivotTables | SEO and content strategy |
+
+::: takeaway
+Bilingual (English and Spanish), with 10 certifications from HubSpot, Google, DataCamp, and others.
+:::
+
+## Experience
+
+- **B2C Operations & Marketing Specialist**, Hamee & ByUR (Jan 2026 to present): marketplace operations, reporting dashboards, and creator partnerships
+- **Marketing Coordinator**, Feels (May 2025 to June 2026): intern recruiting, artist marketing coordination, and Spanish-language support
+- **Administrative Assistant**, AUSD (Oct 2024 to May 2025): scheduling, records, and communication for a busy school office
+
+## Analytics Projects
+
+| Project | What I did |
+|---|---|
+| **Website Traffic Analytics** | GA4 analysis of channels, pages, and key events for a nonprofit |
+| **Wellness Ranch SEO** | Baseline audit and prioritized fixes for my capstone |
+| **TRI Wildfire Analytics** | UTM tracking, email and GA4 analysis for a trauma-recovery nonprofit |
+| **Walmart Forecasting** | Compared four models on weekly sales in R |
+| **EFCU Dashboard** | Quarto dashboard built from a member survey |
+
+## One Result I Am Proud Of
+
+::: {.columns}
+::: {.column width="50%"}
+**Walmart sales forecasting**
+
+::: stat
+2.04%
+:::
+::: stat-label
+MAPE for the ARIMA model
+:::
+:::
+::: {.column width="50%"}
+The simplest time series model beat the model with CPI, unemployment, and fuel price added (MAPE 4.76%).
+:::
+:::
+
+::: takeaway
+More variables did not mean better forecasts, and testing models side by side is how we found out.
+:::
+
+## How This Site Is Built
+
+- **Quarto** website in **R and Positron**, published with **GitHub** and **Netlify**
+- Custom **SCSS** theme layered on the Bootstrap `cosmo` theme
+- Same palette and fonts on the website, the dashboard, and these slides
+
+<br>
+
+<span class="swatch" style="background:#F2D7D9"></span> Blush
+<span class="swatch" style="background:#B5646F"></span> Dusty rose
+<span class="swatch" style="background:#FAF6F2"></span> Cream
+<span class="swatch" style="background:#EFE6DD"></span> Sand
+<span class="swatch" style="background:#4A3F3F"></span> Cocoa
+
+::: {.notes}
+This is the "show how you style the slides" part of the video. Open portfolio-slides.scss and walk through the two sections: defaults (colors and fonts) and rules (the underline under titles, the takeaway box, the stat numbers).
+:::
+
+## Let's Connect
+
+- **Website:** alexa-bueno-ibm6500.netlify.app
+- **LinkedIn:** linkedin.com/in/alexa-bueno11
+- **GitHub:** github.com/Buenoalexa11
+
+::: takeaway
+Thank you! Looking for a digital marketing or e-commerce analytics role where I can turn performance data into clear next steps.
+:::
+
+## Appendix: Links
+
+::: small
+- Repo: [github.com/Buenoalexa11/IBM6500-M10](https://github.com/Buenoalexa11/IBM6500-M10)
+- Source file: [portfolio-slides.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/portfolio-slides.qmd)
+- Live deck: [alexa-bueno-ibm6500.netlify.app/portfolio-slides.html](https://alexa-bueno-ibm6500.netlify.app/portfolio-slides.html)
+:::

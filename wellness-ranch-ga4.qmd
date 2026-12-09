@@ -1,0 +1,170 @@
+---
+title: "Website Traffic Analytics: Wellness Ranch (GA4)"
+pagetitle: "Website Traffic Analytics | Wellness Ranch GA4 | Alexa Bueno"
+description: "GA4 web traffic analysis for Wellness Ranch Equine Assisted Therapy: traffic channels, top pages, engagement, and key events for Oct 8 to Nov 29, 2026, with reproducible R code."
+author: "Alexa Bueno"
+format:
+  html:
+    theme: [cosmo, custom.scss]
+    toc: true
+    code-fold: true
+    code-summary: "Show code"
+execute:
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+library(tidyverse)
+
+# Colors from the site palette (custom.scss)
+rose  <- "#B5646F"
+blush <- "#F2D7D9"
+cocoa <- "#4A3F3F"
+
+theme_site <- theme_minimal(base_size = 14) +
+  theme(panel.grid.major.y = element_blank(),
+        panel.grid.minor = element_blank(),
+        text = element_text(color = cocoa))
+```
+
+## The Question
+
+For my capstone, my team is helping Wellness Ranch Equine Assisted Therapy, a nonprofit in Rancho Cucamonga, improve its digital marketing. The ranch's top goal is donations. Before we change anything, I wanted to know three things from GA4:
+
+1. Where do visitors come from?
+2. Which pages do they actually use?
+3. Can GA4 measure the actions the ranch cares about?
+
+## The Data
+
+I pulled two reports from the ranch's GA4 property, **Traffic acquisition** and **Pages and screens**, for **Oct 8 to Nov 29, 2026**. That window starts when GA4 began collecting data and ends the day before the ranch's SEO fixes begin, so it works as our fall baseline. It covers every session GA4 recorded, not a sample, and it has not yet been cleaned of team test traffic.
+
+The numbers below were copied from those two reports into the code.
+
+```{r}
+#| label: data
+# GA4 > Reports > Traffic acquisition, Oct 8 to Nov 29, 2026
+channels <- tribble(
+  ~channel,         ~sessions, ~engaged, ~eng_rate, ~key_events,
+  "Organic Search",       680,      468,     68.82,           8,
+  "Organic Social",       663,      502,     75.72,           2,
+  "Direct",               487,      263,     54.00,           2,
+  "Referral",              52,       28,     53.85,           3,
+  "AI Assistant",           7,        6,     85.71,           1,
+  "Unassigned",             4,        0,      0.00,           0,
+  "Paid Search",            2,        0,      0.00,           0
+) |>
+  mutate(share = round(sessions / sum(sessions) * 100, 1),
+         key_event_rate = round(key_events / sessions * 100, 2))
+
+# GA4 > Reports > Pages and screens, same dates
+pages <- tribble(
+  ~page,                       ~views,
+  "Home",                        1727,
+  "Community events",             493,
+  "Mental health services",       262,
+  "Volunteer",                    208,
+  "About",                        206,
+  "Individual/couples/family",    191,
+  "Contact",                      162,
+  "Meet the team",                141,
+  "Regional center services",     103,
+  "FAQ",                           90
+)
+```
+
+## The Snapshot
+
+| Sessions | Active users | Engagement rate | Key events | Key event rate |
+|---|---|---|---|---|
+| 1,893 | 1,491 | 66.8% | 16 | 0.69% |
+
+The site gets steady traffic, but only 16 key events came out of 1,893 sessions.
+
+## Where Visitors Come From
+
+```{r}
+#| label: fig-channels
+#| fig-height: 3.6
+channels |>
+  filter(sessions >= 50) |>
+  mutate(channel = fct_reorder(channel, sessions)) |>
+  ggplot(aes(channel, sessions)) +
+  geom_col(fill = rose, width = 0.65) +
+  geom_text(aes(label = sessions), hjust = -0.2, color = cocoa) +
+  coord_flip() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(x = NULL, y = "Sessions",
+       title = "Organic search, organic social, and direct bring most traffic") +
+  theme_site
+```
+
+Organic search (36%), organic social (35%), and direct (26%) make up about 97% of sessions. Instagram and TikTok are doing real work for a site that has not launched paid ads yet. Channels under 50 sessions (AI assistant, unassigned, and paid search) are left off the chart but appear in the next table.
+
+## Traffic Quality, Not Only Volume
+
+```{r}
+#| label: tbl-quality
+channels |>
+  transmute(
+    Channel = channel,
+    Sessions = sessions,
+    `Engagement rate` = paste0(eng_rate, "%"),
+    `Key events` = key_events,
+    `Key event rate` = paste0(key_event_rate, "%")
+  ) |>
+  knitr::kable(align = "lrrrr")
+```
+
+Organic search and organic social bring almost the same number of sessions. Social visitors are the most engaged of the big three (75.7% engagement rate), but organic search produced more key events (8 vs. 2). Referral and AI assistant look strong on rates, but their counts are tiny (3 of 52 and 1 of 7), so I would not read much into them. I am describing what happened and not saying any channel causes conversions.
+
+## What People Read
+
+```{r}
+#| label: fig-pages
+#| fig-height: 4
+pages |>
+  mutate(page = fct_reorder(page, views)) |>
+  ggplot(aes(page, views)) +
+  geom_col(fill = rose, width = 0.65) +
+  geom_text(aes(label = scales::comma(views)), hjust = -0.15, color = cocoa) +
+  coord_flip() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(x = NULL, y = "Page views",
+       title = "The home page gets 44% of all views") +
+  theme_site
+```
+
+The home page gets 1,727 of 3,958 views (44%). Community events is second, which fits how active the ranch is on social media. Of the 16 key events, 9 happened on the home page and 6 on the Contact page.
+
+## The Measurement Gap
+
+GA4 can see page views, engagement, where visitors came from, and visits to the Contact page. It can't yet see:
+
+- **Completed donations,** because the donation platforms finish off-site
+- **Form submissions** that happen in a separate form tool
+- **Paid search results,** because the ranch's Google Ad Grants campaigns have not launched (2 paid sessions so far)
+
+Donations are the ranch's #1 goal, but our CEP baseline found only 26 of 3,923 page views (0.66%) reached a donation page. The site can't yet tell us which traffic leads to a gift.
+
+## What I Would Do Next
+
+1. **Fix tracking first.** Confirm the contact form event fires only after a successful submission, and add UTM tags so social and email show up as their own sources.
+2. **Keep working on SEO.** Organic search brings the most key events, so adding the city to page titles and meta descriptions is worth the effort.
+3. **Make the donate path obvious.** Test a clearer donation button and landing page, then compare equal-length periods before and after.
+4. **Re-pull GA4 monthly.** Compare against this baseline and report counts next to every rate.
+
+## Limits
+
+- Counts are small (16 key events), so these findings are directional.
+- Team test traffic has not been filtered out yet.
+- Totals differ slightly from our CEP slides (1,893 vs. 1,882 sessions) because I re-pulled the data later.
+- The 26 of 3,923 donation-page figure comes from our CEP baseline, not from the two reports above.
+
+## Appendix: Links
+
+- Repo: [github.com/Buenoalexa11/IBM6500-M10](https://github.com/Buenoalexa11/IBM6500-M10)
+- Source file: [wellness-ranch-ga4.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/wellness-ranch-ga4.qmd)
+- Live page: [alexa-bueno-ibm6500.netlify.app/wellness-ranch-ga4.html](https://alexa-bueno-ibm6500.netlify.app/wellness-ranch-ga4.html)

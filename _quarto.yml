@@ -3,18 +3,35 @@ project:
 
 website:
   title: "Alexa Bueno"
+  description: "Portfolio of Alexa Bueno, a Los Angeles marketing and operations professional focused on e-commerce and digital marketing analytics."
+  site-url: https://alexa-bueno-ibm6500.netlify.app
+  open-graph: true
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: dashboard.qmd
-        text: CEP Dashboard
-      - href: styling.qmd
-        text: CSS & SCSS
-      - href: listings.qmd
-        text: Listings
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: resume.qmd
+        text: Resume
+      - href: portfolio-slides.qmd
+        text: Portfolio Presentation
+      - href: wellness-ranch-ga4.qmd
+        text: Website Traffic Analytics
+      - text: More
+        menu:
+          - href: dashboard.qmd
+            text: CEP Dashboard
+          - href: listings.qmd
+            text: Project Listings
+          - href: styling.qmd
+            text: Site Styling
 
 format:
   html:
     theme: [cosmo, custom.scss]
     toc: true
+
+lang: en

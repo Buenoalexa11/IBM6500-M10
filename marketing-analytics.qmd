@@ -1,0 +1,41 @@
+---
+title: "Marketing Analytics"
+pagetitle: "Marketing Analytics Projects | Alexa Bueno"
+description: "Marketing analytics projects by Alexa Bueno: GA4 web traffic analysis, sales forecasting in R, a survey dashboard in Quarto, and email and UTM tracking for a nonprofit."
+---
+
+## What I Do With Data
+
+I use data to answer a business question and then say what I would do about it. My projects cover web analytics, forecasting, survey research, and dashboards, mostly in R and Quarto with GA4, Looker Studio, and Tableau.
+
+## Projects at a Glance
+
+| Project | Business question | Tools | One finding |
+|---|---|---|---|
+| [Website Traffic Analytics](wellness-ranch-ga4.qmd) | Where do Wellness Ranch visitors come from, and what do they do? | GA4, R | Organic search, social, and direct bring almost all traffic, but only 16 key events came from 1,893 sessions |
+| [TRI Analytics](projects/tri-wildfire-analytics.qmd) | Which emails and pages lead to workshop registrations? | GA4, Mailchimp, UTM, Zapier, Looker Studio | Strong engagement, but visitors drop off before the registration form |
+| [Walmart Sales Forecasting](projects/walmart-forecasting.qmd) | Do CPI, unemployment, and fuel prices improve weekly sales forecasts? | R, ARIMA, ARIMAX, ETS | ARIMA had the lowest error (MAPE 2.04%), and the extra variables did not help |
+| [EFCU Member Dashboard](projects/efcu-dashboard.qmd) | Why are members not borrowing? | R, Quarto dashboard, ggplot2 | Employees rate well, but many members don't know about key loan products |
+
+## Web Analytics
+
+My [Website Traffic Analytics](wellness-ranch-ga4.qmd) page walks through a GA4 analysis for my capstone client, with the code included so it can be reproduced. It also shows a limit that matters in practice: completed donations happen on another platform, so GA4 can't yet connect traffic to gifts.
+
+## Forecasting
+
+In the [Walmart project](projects/walmart-forecasting.qmd), my team compared four models using RMSE, MAE, and MAPE. The simplest time series model beat the one with extra economic variables, which was a good reminder to test a more complicated model against a simpler one before choosing it.
+
+## Dashboards and Survey Research
+
+The [EFCU dashboard](projects/efcu-dashboard.qmd) is a four-page Quarto dashboard built from a 128-member survey. The [CEP Dashboard page](dashboard.qmd) explains how it is built, and I plan to reuse the layout for the Wellness Ranch data once enough has been collected.
+
+## Marketing Operations Analytics
+
+In my current role I maintain reporting dashboards and documentation across TikTok Shop, Shopify, Walmart, Amazon, and Target Plus, so I see the reporting side of e-commerce every day.
+
+## Skills
+
+- **Analysis:** R (tidyverse, ggplot2), SQL, BigQuery, Excel PivotTables
+- **Reporting:** GA4, Looker Studio, Tableau, Quarto dashboards
+- **Methods:** Time series forecasting, survey analysis, UTM attribution, funnel and drop-off analysis
+- **Communication:** Turning results into plain recommendations for non-technical teams

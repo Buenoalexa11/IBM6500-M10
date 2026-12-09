@@ -1,0 +1,94 @@
+---
+title: "Resume"
+pagetitle: "Resume | Alexa Bueno, E-Commerce & Digital Marketing Analytics"
+description: "Resume of Alexa Bueno: B2C operations and marketing specialist and M.S. Digital Marketing & Analytics student with experience in GA4, Looker Studio, Tableau, marketplace reporting, and email marketing."
+toc: false
+---
+
+**Los Angeles, CA** | [LinkedIn](https://www.linkedin.com/in/alexa-bueno11) | [GitHub](https://github.com/Buenoalexa11) | [Email](mailto:Buenoalexa11@gmail.com)
+
+<!-- To add a PDF download: save your PDF as files/Alexa-Bueno-Resume.pdf, then remove the comment markers around the next line. -->
+<!-- [Download PDF](files/Alexa-Bueno-Resume.pdf){.btn .btn-primary} -->
+
+## Summary
+
+Marketing and operations professional pursuing an M.S. in Digital Marketing & Analytics, with hands-on experience in marketplace reporting across five platforms, GA4, and email marketing. I like turning performance data into clear next steps and keeping marketing, operations, and customer-facing teams on the same page. Looking for a digital marketing analyst or e-commerce marketing analyst role.
+
+## Professional Experience
+
+### B2C Operations & Marketing Specialist, Hamee & ByUR
+*Jan 2026 to Present*
+
+- Coordinate daily operations and communications across five marketplace platforms (TikTok Shop, Shopify, Walmart, Amazon, and Target Plus), managing frequent changes and competing priorities.
+- Maintain accurate documentation and reporting dashboards so records stay current and reliable.
+- Vet influencer partners and make accept or reject decisions as part of an ongoing creator partnership strategy. Select affiliates have become brand partners.
+- Serve as the point of contact between marketing and operations teams, resolving requests and issues in a fast-moving, resource-conscious environment.
+
+### Marketing Coordinator, Feels (Music Messaging App)
+*May 2025 to June 2026*
+
+- Led recruiting and sourcing of interns directly from universities, managing outreach and the candidate pipeline. Several interns converted to hires.
+- Served on a selection committee for a sorority-based program, evaluating candidates and making accept or reject decisions.
+- Partnered with independent artists and label teams to schedule and coordinate marketing meetings and promotional planning.
+- Provided bilingual (Spanish and English) support for user-facing messaging and shared insights on the Spanish music industry to shape audience-focused campaigns.
+- Worked cross-functionally in a startup environment with shifting priorities.
+
+### Administrative Assistant, AUSD
+*Oct 2024 to May 2025*
+
+- Owned scheduling of meetings, appointments, and events for administrators, faculty, students, and parents in a high-volume office.
+- Managed calendars with competing requirements across multiple stakeholders.
+- Kept all parties informed with clear, frequent communication.
+- Maintained organized records and documentation to support office operations and compliance.
+
+## Selected Analytics Projects
+
+- **[Website Traffic Analytics: Wellness Ranch](wellness-ranch-ga4.qmd).** GA4 analysis of channels, pages, and key events for a nonprofit client.
+- **[Wellness Ranch SEO Performance Analysis](projects/wellness-ranch-seo.qmd).** Baseline SEO audit and prioritized fixes for my capstone project.
+- **[TRI Analytics: LA Wildfire Recovery](projects/tri-wildfire-analytics.qmd).** UTM tagging, email and GA4 analysis, and a reporting workflow for a trauma-recovery nonprofit.
+- **[Walmart Sales Forecasting](projects/walmart-forecasting.qmd).** Compared Seasonal Naive, ETS, ARIMA, and ARIMAX models on weekly sales.
+- **[EFCU Member Opinion Dashboard](projects/efcu-dashboard.qmd).** Quarto dashboard built in R from a member survey.
+
+## Skills
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Analytics & Tools**
+
+- GA4, Looker Studio, and Tableau
+- R, Positron, and Quarto
+- SQL and BigQuery
+- Excel PivotTables
+- GitHub and Qualtrics
+:::
+
+::: {.column width="50%"}
+**Marketing & Operations**
+
+- Email marketing (Klaviyo, HubSpot)
+- TikTok Shop, Shopify, Walmart, Amazon, and Target Plus
+- CRM and ticketing (Zendesk)
+- Applicant tracking (Ashby)
+- Scheduling, documentation, and cross-team coordination
+- Bilingual: English and Spanish
+:::
+
+::::
+
+## Education
+
+**M.S. Digital Marketing & Analytics**, Cal Poly Pomona | Expected May 2027
+
+**B.S. Marketing**, California State University, Los Angeles | 2021 to 2025
+
+## Certifications
+
+- HubSpot: Email Marketing Certification (2025)
+- HubSpot: Digital Advertising (2025)
+- Google: Manage GA4 Data (2025)
+- LinkedIn Learning: Excel PivotTables (2025)
+- DataCamp: Introduction to SQL, Intermediate SQL, and Introduction to BigQuery (2026)
+- Coursera: Intro to Data Analysis (2024)
+- Udemy: Sales Analytics & Modeling (2024)
+- Hootsuite: Social Marketing (2021)

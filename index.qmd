@@ -1,6 +1,8 @@
 ---
 title: "Alexa Bueno"
-subtitle: "Operations & E-Commerce | M.S. Digital Marketing & Analytics"
+pagetitle: "Alexa Bueno | E-Commerce & Digital Marketing Analytics Portfolio"
+subtitle: "E-Commerce & Digital Marketing Analytics | M.S. Digital Marketing & Analytics"
+description: "Portfolio of Alexa Bueno, a Los Angeles marketing and operations professional and M.S. Digital Marketing & Analytics student focused on e-commerce and digital marketing analytics. GA4, Looker Studio, Tableau, R, and marketplace reporting."
 image: images/profile.jpg
 toc: false
 about:
@@ -14,6 +16,9 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/Buenoalexa11
+    - icon: envelope
+      text: Email
+      href: mailto:Buenoalexa11@gmail.com
 ---
 
 ## About Me
@@ -22,9 +27,29 @@ Hi, I'm Alexa! I'm a marketing and operations professional based in Los Angeles,
 
 I've worked with startups and consumer brands across music technology, toys, and Korean skincare. Right now I'm a B2C Operations & Marketing Specialist at Hamee and ByUR, where I keep things running across TikTok Shop, Shopify, Walmart, Amazon, and Target Plus. I like being the person who connects the dots between teams, and grad school is helping me get better at backing those decisions up with data.
 
+::: {.callout-note}
+## Who this site is for
+This portfolio is for hiring managers and recruiters looking for an entry-level to early-career **digital marketing analyst** or **e-commerce marketing analyst**. If that's you, the tabs above show my analytics projects, my web traffic analysis, and my resume.
+:::
+
 ## Career Aspirations
 
-I'm working toward a role in operations and e-commerce where I can use analytics to improve how teams work and how customers experience a brand. I'm most interested in the space where marketing, process, and data overlap, like turning performance reports into clear next steps or making marketplace operations run more smoothly.
+I'm working toward a role in e-commerce and digital marketing analytics where I can turn performance data into clear next steps. The three roles I'm aiming for are:
+
+- **E-Commerce Marketing Analyst**, reporting on marketplace performance across channels
+- **Digital Marketing Analyst**, with a focus on web analytics, SEO, and GA4
+- **Email & CRM Marketing Analyst**, using Klaviyo and HubSpot to understand customer behavior
+
+I'm most interested in the space where marketing, process, and data overlap, like making marketplace reports easier to act on or finding out which channels actually bring in engaged visitors.
+
+## Highlights
+
+- **Marketplace reporting:** I coordinate daily operations and keep reporting dashboards current across five platforms: TikTok Shop, Shopify, Walmart, Amazon, and Target Plus.
+- **Creator partnerships:** I vet influencer partners and make accept or reject decisions, and some affiliates have grown into brand partners.
+- **Recruiting results:** At Feels I led intern sourcing from universities, and several interns converted into hires.
+- **Startup mentorship:** I worked in a tech-music startup and was mentored by executives from Twitter and Interscope Records.
+- **Hands-on analytics:** I'm analyzing real GA4 data for a nonprofit client in my capstone, and I built a survey dashboard in Quarto and R.
+- **Continuous learning:** 10 certifications from HubSpot, Google, LinkedIn Learning, DataCamp, Coursera, Udemy, and Hootsuite.
 
 ## Experience
 
@@ -62,6 +87,17 @@ I'm working toward a role in operations and e-commerce where I can use analytics
 :::: {.columns}
 
 ::: {.column width="50%"}
+**Analytics & Tools**
+
+- GA4, Looker Studio, and Tableau
+- R, Positron, and Quarto
+- SQL and BigQuery (DataCamp)
+- Excel PivotTables
+- GitHub and Qualtrics
+- Data analysis and performance reporting
+:::
+
+::: {.column width="50%"}
 **Marketing & E-Commerce**
 
 - Growth marketing and campaign strategy
@@ -69,26 +105,18 @@ I'm working toward a role in operations and e-commerce where I can use analytics
 - TikTok Shop, Shopify, Amazon, and Walmart
 - SEO and content strategy
 - Email marketing (Klaviyo, HubSpot)
-:::
-
-::: {.column width="50%"}
-**Analytics & Tools**
-
-- GA4, Looker Studio, and Tableau
-- R, Positron, and Quarto
-- GitHub
-- Qualtrics
-- Data analysis and performance reporting
+- Customer support with Zendesk
+- Bilingual: English and Spanish
 :::
 
 ::::
 
 ## Education
 
-**M.S. Digital Marketing & Analytics**  
+**M.S. Digital Marketing & Analytics**
 Cal Poly Pomona | Expected May 2027
 
-**B.S. Marketing**  
+**B.S. Marketing**
 California State University, Los Angeles | 2021 to 2025
 
 ## Certifications

@@ -1,0 +1,57 @@
+---
+title: "Digital Marketing"
+pagetitle: "Digital Marketing Work | Alexa Bueno"
+description: "How I approach digital marketing: SEO, email attribution, and social and creator channels, with examples from my nonprofit client projects and e-commerce work."
+---
+
+## How I Think About Digital Marketing
+
+Before I pick a channel, I ask three questions: who is the audience, what do I want them to do, and how will I know it worked? Most of what I have learned in my M.S. program and my e-commerce job comes back to those questions. The examples below come from my own projects and work.
+
+## 1. Search Visibility: Wellness Ranch SEO
+
+For my capstone, I am the SEO lead for Wellness Ranch Equine Assisted Therapy, a nonprofit in Rancho Cucamonga. People in the Inland Empire need to find the ranch when they search for therapy, and the ranch needs donations to keep care affordable.
+
+What I did first was measure before changing anything:
+
+- Search Console baseline (Sept 1 to Nov 28): 969 clicks and a 4.36% click-through rate
+- Semrush audit: 88% site health with 49 warnings
+- 19 issues scored from 1 to 5 on importance, opportunity, and severity
+- Top issue: duplicate Donate pages, which hurt the page that matters most
+
+The fixes come next, starting with adding the city name to page titles and meta descriptions. Then I will compare results to the baseline each month. [Read the full SEO project](projects/wellness-ranch-seo.qmd).
+
+## 2. Email and Attribution: TRI
+
+For the Trauma Resource Institute's wildfire recovery outreach, the email program was already strong, with a 46.13% average open rate across 26 campaigns. The problem was that no one could say which emails led to registrations, because Mailchimp, the website, and GA4 were not connected.
+
+My team set up one UTM naming convention for every link in the emails, used Bitly for click tracking, and tested an automated workflow from Bitly to Zapier to Google Sheets to Looker Studio. The GA4 data also showed a drop-off between the wildfire pages and the registration form, so we recommended a shorter form and clearer calls to action. [Read the TRI project](projects/tri-wildfire-analytics.qmd).
+
+## 3. Social and Creator Channels
+
+At Hamee and ByUR I vet influencer partners and decide who to accept or decline, and some affiliates have grown into brand partners. In my client work, social media has shown up very differently depending on the audience:
+
+| | Wellness Ranch | TRI wildfire outreach |
+|---|---|---|
+| Organic social share of traffic | About 35% of sessions | Very little |
+| Where visitors come from | Organic search, social, and direct | About 86% direct and organic search |
+| What that suggests | Instagram and TikTok are real traffic sources | Email and search matter more |
+
+These are two different organizations, time periods, and audiences, so I don't treat them as a head-to-head comparison. The lesson is that the same channel can work very differently, so I check each client's data before deciding where to spend effort.
+
+## 4. Looking at Quality, Not Only Volume
+
+Traffic counts can be misleading. In the Wellness Ranch GA4 data, organic social and organic search brought about the same number of sessions, but organic search produced more of the key events (8 vs. 2). I try to look at engagement and actions along with visits. [See the full GA4 analysis](wellness-ranch-ga4.qmd).
+
+## Tools I Use
+
+- **Analytics and SEO:** GA4, Google Search Console, Semrush, Looker Studio
+- **Email and CRM:** Mailchimp, Klaviyo, HubSpot, Zendesk
+- **Tracking and automation:** UTM tagging, Bitly, Zapier
+- **Marketplaces:** TikTok Shop, Shopify, Walmart, Amazon, and Target Plus
+
+## Related Projects
+
+- [Wellness Ranch SEO Performance Analysis](projects/wellness-ranch-seo.qmd)
+- [TRI Analytics: LA Wildfire Recovery](projects/tri-wildfire-analytics.qmd)
+- [Website Traffic Analytics](wellness-ranch-ga4.qmd)
