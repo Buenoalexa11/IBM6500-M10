@@ -1,7 +1,11 @@
 ---
 title: "Website Project Final Deliverables and Presentation Submission Site"
 author: "Alexa Bueno"
-format: html
+format:
+  html:
+    theme: [cosmo, ../custom.scss]
+    embed-resources: true
+    toc: false
 ---
 
 ## Term Project: Portfolio Website Construction
@@ -13,6 +17,7 @@ This is my submission for the IBM 6500 term project. My portfolio website is bui
 - Website URL: [https://alexa-bueno-ibm6500.netlify.app/](https://alexa-bueno-ibm6500.netlify.app/)
 - GitHub repo URL: [https://github.com/Buenoalexa11/IBM6500-M10](https://github.com/Buenoalexa11/IBM6500-M10)
 - This submission file on GitHub: [Website-Project-Final-Deliverables-and-Presentation-Submission-Site.qmd](https://github.com/Buenoalexa11/IBM6500-M10/blob/main/Website-Project-Final-Deliverables-and-Presentation-Submission-Site.qmd)
+- This submission page, live: [Website-Project-Final-Deliverables-and-Presentation-Submission-Site.html](https://buenoalexa11.github.io/IBM6500-M10/Website-Project-Final-Deliverables-and-Presentation-Submission-Site.html)
 
 ## Required Site Tabs (Live Pages)
 
@@ -47,3 +52,4 @@ This is my submission for the IBM 6500 term project. My portfolio website is bui
 - Repo: https://github.com/Buenoalexa11/IBM6500-M10
 - Live website: https://alexa-bueno-ibm6500.netlify.app/
 - This file on GitHub: https://github.com/Buenoalexa11/IBM6500-M10/blob/main/Website-Project-Final-Deliverables-and-Presentation-Submission-Site.qmd
+- This page, live: https://buenoalexa11.github.io/IBM6500-M10/Website-Project-Final-Deliverables-and-Presentation-Submission-Site.html
